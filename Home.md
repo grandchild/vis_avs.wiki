@@ -1,3 +1,3 @@
-Welcome to the vis_avs wiki!
+Welcome to the GCC-AVS wiki!
 
 * [Random notes, not quite issues](notes)
