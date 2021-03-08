@@ -3,3 +3,4 @@
      **19.6fps** (gcc) vs. **22.3fps** (original)
 
 * But our DDM is a bit faster than the one in original AVS! 🥳 😑
+* `r_defs.h`:`BLEND4` fails in the ASM version. it's `#def 0`ed for now but it makes things quite a bit slower.
