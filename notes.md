@@ -1,6 +1,18 @@
+### Todo
+* APEs to be integrated/rewritten:
+  * **Colormap**
+  * **Texer II**
+  * **AVS Trans**
+  * Texer
+  * AddBorder
+  * Multifilter
+  * Fyrewurx
+* Find out why some APEs cannot be loaded. Some ABI difference, or symbol export thingie?
+
+### Status
 * Current slowdown for _mig - flounder - velvet ice.avs_ (from WA2 newpicks) @ 1332x662px resolution:
 
      **19.6fps** (gcc) vs. **22.3fps** (original)
 
-* But our DDM is a bit faster than the one in original AVS! 🥳 😑
-* FIXED ~`r_defs.h`:`BLEND4` fails in the ASM version. it's `#if 0`ed for now but it makes things quite a bit slower.~
+* DDM is a bit faster than the one in original AVS! 🥳 😑
+
