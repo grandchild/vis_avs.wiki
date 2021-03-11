@@ -16,3 +16,5 @@
 
 * DDM is a bit faster than the one in original AVS! 🥳 😑
 
+### Bugs
+* BufferSave 4th action "Alternate Restore/Save" cannot be saved. If it is selected, the previously set mode is saved instead (i.e. nothing changes).
