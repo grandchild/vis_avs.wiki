@@ -3,6 +3,7 @@
   * **Colormap**
   * **Texer II**
   * **AVS Trans**
+  * **Triangle**
   * Texer
   * AddBorder
   * Multifilter
